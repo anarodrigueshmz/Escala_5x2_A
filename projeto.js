@@ -5,7 +5,7 @@ const A = ["Kailane", "Camila", "Reismar", "Girlene"];
 const B = ["Elita", "Sara", "Lucilene"];
 const C = ["Gabriel", "Wyrla", "Marcilene"];
 const D = ["Sofia", "Luana", "Alextander", "Niliane"];
-const E = ["Ana", "Lucyane"];
+const E = ["Ana", "Lucyane", "Mirelio"];
 const F = ["Aurea", "Noeli", "Claudia", "Lucimara", "Kimberly"];
 
 const grupos = [A, B, C, D, E, F];
@@ -36,7 +36,7 @@ function mostrar() {
     else if (nome === "Sofia" || nome === "Luana" || nome === "Alextander" || nome === "Niliane") {
         grupo = 3;
     }
-    else if (nome === "Ana" || nome === "Lucyane") {
+    else if (nome === "Ana" || nome === "Lucyane" || nome === "Mirelio") {
         grupo = 4;
     }
     else if (nome === "Aurea" || nome === "Noeli" || nome === "Claudia" || nome === "Lucimara" || nome === "Kimberly") {
